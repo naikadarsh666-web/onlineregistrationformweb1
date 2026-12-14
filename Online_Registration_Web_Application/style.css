@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+:root{--ink:#1d2940;--blue:#4165e8;--muted:#77839a;--bg:#f4f7fc;--line:#e3e9f3;--green:#16845b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font-family:Inter,Arial,sans-serif;color:var(--ink)}
+.header{height:76px;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 8%;box-shadow:0 3px 18px #1d294008}
+.logo{font-weight:800;font-size:25px;letter-spacing:-1px}.logo span,h1 span{color:var(--blue)}
+.header-label{font-size:11px;font-weight:700;letter-spacing:1.6px;color:#7c879b}
+.container{max-width:900px;margin:0 auto;padding:48px 25px 65px}
+.intro{text-align:center;margin-bottom:35px}
+.eyebrow{font-size:11px;letter-spacing:2px;font-weight:800;color:var(--blue)}
+h1{font-size:clamp(34px,5vw,46px);letter-spacing:-1.5px;margin:12px 0;color:var(--ink)}
+.intro>p:last-child,.success-text{font-size:14px;line-height:1.7;color:var(--muted);max-width:610px;margin:0 auto}
+#registrationForm,.result-card{background:#fff;border-radius:17px;padding:32px;box-shadow:0 10px 35px #1d294009}
+.form-section{margin-bottom:30px}
+.form-section h2,.result-heading h2{font-size:18px;margin:0 0 20px;padding-bottom:13px;border-bottom:1px solid var(--line)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.field{display:flex;flex-direction:column;gap:8px}
+.field label{font-size:13px;font-weight:600;color:#46536a}
+input,select,textarea{font:inherit;font-size:14px;color:var(--ink);background:#fff;border:1px solid #dce3ef;border-radius:8px;padding:12px 13px;width:100%;outline:none;transition:border .2s,box-shadow .2s}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #4165e81a}
+textarea{resize:vertical}
+.check-row{display:flex;align-items:flex-start;gap:10px;font-size:13px;line-height:1.6;color:#566277;margin-top:20px}
+.check-row input{width:16px;height:16px;margin-top:2px;accent-color:var(--blue);flex-shrink:0}
+.form-actions{display:flex;justify-content:flex-end;gap:12px;margin-top:28px}
+.btn{border:0;border-radius:8px;padding:13px 20px;font-size:13px;font-weight:700;text-decoration:none;cursor:pointer;display:inline-flex;align-items:center;gap:10px}
+.primary{background:var(--blue);color:white}.primary:hover{background:#3152ca}
+.light{background:#f0f3f9;color:#526078}.light:hover{background:#e5eaf3}
+.form-note{font-size:11px;color:#909bad;text-align:right;margin-top:17px}
+footer{background:#fff;text-align:center;padding:22px;color:#8b96a8;font-size:11px}
+.result-container{text-align:center;max-width:820px}
+.success-mark{width:55px;height:55px;border-radius:50%;display:grid;place-items:center;background:#e1f5eb;color:var(--green);font-size:28px;font-weight:700;margin:0 auto 18px}
+.success-text{margin-bottom:30px}
+.result-card{text-align:left}
+.result-heading{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.result-heading h2{margin-bottom:10px;flex:1}
+.status{font-size:11px;font-weight:700;color:var(--green);background:#e7f7ef;padding:7px 10px;border-radius:20px;margin-bottom:10px}
+.data-table div{display:grid;grid-template-columns:38% 62%;gap:12px;padding:14px 10px;border-bottom:1px solid var(--line);font-size:13px}
+.data-table div:nth-child(odd){background:#fafbfe}
+.data-table span{color:var(--muted)}
+.data-table strong{font-weight:600;overflow-wrap:anywhere}
+.centered{justify-content:center}
+@media(max-width:650px){.header{padding:0 5%;}.header-label{font-size:9px;letter-spacing:1px}.container{padding:35px 15px 45px}#registrationForm,.result-card{padding:22px}.form-grid{grid-template-columns:1fr}.form-actions{flex-wrap:wrap}.data-table div{grid-template-columns:1fr;gap:5px}}
+@media print{body{background:white}.header,footer,.form-actions{display:none}.container{padding:0}#registrationForm,.result-card{box-shadow:none;border:1px solid #ddd}}
